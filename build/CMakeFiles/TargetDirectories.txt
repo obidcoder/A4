@@ -1,0 +1,10 @@
+C:/Users/obice/Documents/A4/build/CMakeFiles/main.dir
+C:/Users/obice/Documents/A4/build/CMakeFiles/tests.dir
+C:/Users/obice/Documents/A4/build/CMakeFiles/edit_cache.dir
+C:/Users/obice/Documents/A4/build/CMakeFiles/rebuild_cache.dir
+C:/Users/obice/Documents/A4/build/_deps/catch2-build/CMakeFiles/edit_cache.dir
+C:/Users/obice/Documents/A4/build/_deps/catch2-build/CMakeFiles/rebuild_cache.dir
+C:/Users/obice/Documents/A4/build/_deps/catch2-build/src/CMakeFiles/Catch2.dir
+C:/Users/obice/Documents/A4/build/_deps/catch2-build/src/CMakeFiles/Catch2WithMain.dir
+C:/Users/obice/Documents/A4/build/_deps/catch2-build/src/CMakeFiles/edit_cache.dir
+C:/Users/obice/Documents/A4/build/_deps/catch2-build/src/CMakeFiles/rebuild_cache.dir
